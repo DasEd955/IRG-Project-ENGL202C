@@ -1,0 +1,7 @@
+# The two roadmap sections. Resources point to a section with `section: 1` or `section: 2`.
+- number: 1
+  title: "Get Set Up Legally"
+  url: /get-set-up-legally/
+- number: 2
+  title: "Build the Business"
+  url: /build-the-business/

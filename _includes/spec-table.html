@@ -1,0 +1,52 @@
+{%- comment -%}
+  Identifying information block. Same labels, same order, same position on all six resource pages.
+  Usage: {% include spec-table.html resource=page %}
+{%- endcomment -%}
+{%- assign r = include.resource %}
+<table class="spec">
+  <caption><span class="caption-tag">Table 1.</span> Identifying information</caption>
+  <tbody>
+    <tr>
+      <th scope="row">URL</th>
+      <td>
+        <a class="ext spec__link" href="{{ r.website }}">
+          <span class="spec__link-text">{{ r.link_text }}</span>
+          <span class="spec__url">{{ r.website | remove_first: "https://" | remove_first: "http://" }}</span>
+          {%- include icon.html name="external" -%}
+          <span class="visually-hidden"> (external site)</span>
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <th scope="row">Publisher</th>
+      <td>{{ r.publisher }}</td>
+    </tr>
+    <tr>
+      <th scope="row">Cost</th>
+      <td>
+        <ul class="spec__cost">
+          {%- assign cost_items = r.cost | split: ";" %}
+          {%- for item in cost_items %}
+          {%- assign cost_item = item | strip %}
+          {%- comment -%} Copper marks prices and fees; conditions such as "Issued immediately online" stay in ink. {%- endcomment -%}
+          {%- if cost_item contains "$" or cost_item contains "Free" or cost_item contains "fee" %}
+          <li class="spec__price">{{ cost_item }}</li>
+          {%- else %}
+          <li>{{ cost_item }}</li>
+          {%- endif %}
+          {%- endfor %}
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <th scope="row">Last verified</th>
+      <td>
+        {%- if r.last_verified and r.last_verified != "" -%}
+        {{ r.last_verified }}
+        {%- else -%}
+        <span class="pending">Not yet confirmed</span>
+        {%- endif -%}
+      </td>
+    </tr>
+  </tbody>
+</table>

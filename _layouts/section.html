@@ -1,0 +1,35 @@
+---
+layout: default
+---
+{%- assign section_steps = site.resources | where: "section", page.section | sort: "step" %}
+<article class="doc">
+  <h1 class="part-title">
+    <span class="part-title__tile" aria-hidden="true"><span class="part-title__label">Section</span><span class="part-title__num">{{ page.section }}</span></span>
+    <span class="part-title__name">{{ page.title }}</span>
+  </h1>
+  <div class="prose">
+    {{ content }}
+  </div>
+  <table class="spec spec--steps">
+    <caption><span class="caption-tag">Table 1.</span> Steps in Section {{ page.section }}</caption>
+    <thead>
+      <tr>
+        <th scope="col">Step</th>
+        <th scope="col">Resource</th>
+        <th scope="col">What you get</th>
+        <th scope="col">Cost</th>
+      </tr>
+    </thead>
+    <tbody>
+      {%- for r in section_steps %}
+      <tr>
+        <td class="spec__step">{{ r.step }}</td>
+        <th scope="row"><a href="{{ r.url | relative_url }}">{{ r.short_title }}</a></th>
+        <td>{{ r.outcome }}</td>
+        <td class="spec__money">{{ r.cost_summary }}</td>
+      </tr>
+      {%- endfor %}
+    </tbody>
+  </table>
+  {% include step-nav.html %}
+</article>

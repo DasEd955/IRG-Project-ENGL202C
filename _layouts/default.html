@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+{% include head.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  {% include header.html %}
+  {% include band.html %}
+  <div class="layout">
+    <nav class="toc" aria-label="Table of contents" data-toc>
+      <p class="toc__heading" aria-hidden="true">Contents</p>
+      <button class="toc__toggle" type="button" aria-expanded="false" aria-controls="toc-list">
+        {% include icon.html name="menu" %}<span>Contents</span>
+      </button>
+      {% include toc.html %}
+    </nav>
+    <main id="main" class="main" tabindex="-1">
+      {{ content }}
+    </main>
+  </div>
+  {% include footer.html %}
+</body>
+</html>

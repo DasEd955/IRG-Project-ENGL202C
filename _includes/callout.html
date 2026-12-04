@@ -1,0 +1,11 @@
+{%- comment -%} One callout. type is cost, deadline, or warning; the label word and icon carry the meaning, not color. {%- endcomment -%}
+{%- case include.type -%}
+{%- when "deadline" -%}{%- assign callout_label = "Deadline" -%}
+{%- when "warning" -%}{%- assign callout_label = "Warning" -%}
+{%- when "cost" -%}{%- assign callout_label = "Cost" -%}
+{%- else -%}{%- assign callout_label = "Note" -%}
+{%- endcase -%}
+<{{ include.tag | default: "div" }} class="callout callout--{{ include.type }}">
+  <p class="callout__label">{% include icon.html name=include.type %}<span>{{ callout_label }}<span class="visually-hidden">:</span></span></p>
+  <p class="callout__text">{{ include.text | smartify }}</p>
+</{{ include.tag | default: "div" }}>

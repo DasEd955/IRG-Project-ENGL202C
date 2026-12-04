@@ -1,0 +1,11 @@
+# Parts of the About page. The id must match the heading id on about.md.
+- id: whats-in-the-guide
+  title: "What's in the Guide"
+- id: who-the-guide-is-for
+  title: "Who the Guide Is For"
+- id: what-the-guide-assumes
+  title: "What the Guide Assumes You Know"
+- id: how-the-guide-is-organized
+  title: "How the Guide Is Organized"
+- id: tips-for-using-the-guide
+  title: "Tips for Using the Guide"

@@ -1,0 +1,11 @@
+{%- comment -%} Green header band on interior pages: breadcrumb, then the step code set large on resource pages. {%- endcomment -%}
+<div class="band{% if page.collection == "resources" %} band--part{% endif %}">
+  <div class="band__inner">
+    {% include breadcrumb.html %}
+    {%- if page.collection == "resources" %}
+    <p class="band__part"><span class="band__part-id">{{ page.code }}</span> <span class="band__part-step">Step {{ page.step }} of {{ site.resources.size }}</span></p>
+    {%- elsif page.band_note %}
+    <p class="band__code">{{ page.band_note }}</p>
+    {%- endif %}
+  </div>
+</div>

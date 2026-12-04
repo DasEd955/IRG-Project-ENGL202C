@@ -1,0 +1,19 @@
+{%- if page.prev_page or page.next_page %}
+<nav class="step-nav" aria-label="Previous and next pages">
+  {%- if page.prev_page %}
+  <a class="step-nav__link step-nav__link--prev" href="{{ page.prev_page.url | relative_url }}" rel="prev">
+    {% include icon.html name="prev" %}
+    <span class="step-nav__dir">Previous</span>
+    <span class="step-nav__title">{{ page.prev_page.title }}</span>
+  </a>
+  {%- endif %}
+  {%- if page.next_page %}
+  <a class="step-nav__link step-nav__link--next" href="{{ page.next_page.url | relative_url }}" rel="next">
+    <span class="step-nav__dir">Next</span>
+    <span class="step-nav__title">{{ page.next_page.title }}</span>
+    {% include icon.html name="next" %}
+  </a>
+  {%- endif %}
+</nav>
+{%- endif %}
+<p class="to-top"><a href="#top">{% include icon.html name="up" %}Back to top</a></p>

@@ -1,0 +1,133 @@
+---
+layout: home
+title: "Home"
+description: "Turn what you build into a registered Pennsylvania LLC, a first client, and experience you can defend in an interview. Six steps, mostly free."
+---
+{%- assign steps = site.resources | sort: "step" -%}
+
+<section class="hero" aria-labelledby="guide-title">
+  <div class="hero__inner">
+    <div class="hero__text">
+      <h1 id="guide-title" class="hero__title">
+        <span class="hero__title-main">{{ site.title }}</span>
+        <span class="hero__title-sub">{{ site.subtitle }}</span>
+      </h1>
+      <!-- DRAFT: EJ to reword -->
+      <p class="hero__lede">Turn what you already build into a registered company, a first client, and experience you can defend in an interview. Six steps, in the order you will do them.</p>
+      <div class="hero__actions">
+        <a class="button button--primary" href="{{ '/get-set-up-legally/' | relative_url }}">Start the roadmap{% include icon.html name="next" %}</a>
+        <a class="button button--quiet" href="{{ '/about/' | relative_url }}">About this guide</a>
+      </div>
+    </div>
+
+    <table class="spec spec--hero">
+      <caption><span class="caption-tag">Table 1.</span> Cost at a glance</caption>
+      <tbody>
+        <tr>
+          <th scope="row">Form the LLC</th>
+          <td><strong class="spec__figure">$125</strong> one time state filing fee</td>
+        </tr>
+        <tr>
+          <th scope="row">Annual report</th>
+          <td><strong class="spec__figure">$7</strong> each year, due September 30, starting the year after formation</td>
+        </tr>
+        <tr>
+          <th scope="row">Everything else</th>
+          <td><strong class="spec__figure">Free</strong> legal help, federal tax ID, consulting, accelerator programs, and developer tools</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="hero__more"><a href="{{ '/cost-at-a-glance/' | relative_url }}">See the cost of every resource</a></p>
+</section>
+
+<div class="home__body">
+
+  <section class="home__intro" aria-labelledby="problem-heading">
+    <div class="home__problem">
+      <h2 id="problem-heading">Why this guide exists</h2>
+      <!-- DRAFT: EJ to reword -->
+      <p>Most entry level tech jobs ask for experience, and most students wait for an internship to give it to them. You do not have to wait. If you can already build an app, a website, or a circuit, you can turn that project into a registered Pennsylvania business and create the experience yourself.</p>
+      <p>This guide shows you how in six steps. Each step is an official or Penn State resource that is free or cheap, and most students do not know it exists. You finish with a legal entity, a product in front of real users, and a resume entry a recruiter can verify.</p>
+    </div>
+
+    <div class="home__worries">
+      <h2 id="worries-heading">Three common worries</h2>
+      <!-- DRAFT: EJ to reword -->
+      <dl class="worries">
+        <div class="worries__item">
+          <dt>Is it expensive?</dt>
+          <dd>No. Forming the LLC costs $125, plus a $7 annual report. The federal tax ID is free, and so are the legal clinic, business consulting, and accelerator programs in this guide.</dd>
+        </div>
+        <div class="worries__item">
+          <dt>Is it legally risky?</dt>
+          <dd>You do not have to figure out the legal side alone. Penn State's <a href="{{ '/resources/entrepreneur-assistance-clinic/' | relative_url }}">Entrepreneur Assistance Clinic</a> gives free help from law students supervised by licensed attorneys, before you file anything.</dd>
+        </div>
+        <div class="worries__item">
+          <dt>Does my own company count as experience?</dt>
+          <dd>Your LLC gets a public record with its formation date that a recruiter can check in under a minute. Add a working product and a first client, and you have experience you can explain and defend.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="roadmap" aria-labelledby="roadmap-heading">
+    <h2 id="roadmap-heading">The roadmap</h2>
+    <!-- DRAFT: EJ to reword -->
+    <p class="roadmap__lede">Six resources in two sections. Do Section 1 in order; each step depends on the one before it.</p>
+    <figure class="figure figure--diagram">
+      <div class="diagram">
+        {%- for section in site.data.sections %}
+        <section class="diagram__group" aria-labelledby="diagram-section-{{ section.number }}">
+          <h3 class="diagram__group-title" id="diagram-section-{{ section.number }}"><a href="{{ section.url | relative_url }}">Section {{ section.number }}: {{ section.title }}</a></h3>
+          <ol class="diagram__chain">
+            {%- for r in steps %}{% if r.section == section.number %}
+            <li class="diagram__block">
+              <a class="diagram__link" href="{{ r.url | relative_url }}">
+                <span class="diagram__num" aria-hidden="true">{{ r.step }}</span>
+                <span class="diagram__name"><span class="visually-hidden">Step {{ r.step }}: </span>{{ r.short_title }}</span>
+                <span class="diagram__cost">{{ r.cost_tag }}</span>
+              </a>
+            </li>
+            {%- endif %}{% endfor %}
+          </ol>
+        </section>
+        {%- endfor %}
+      </div>
+      <figcaption><span class="caption-tag">Figure 1.</span> The six step roadmap from project to company. Select a step to open its page.</figcaption>
+    </figure>
+  </section>
+
+  <section class="home__split" aria-labelledby="people-heading">
+    <div>
+      <h2 id="people-heading">People who can help</h2>
+      <!-- DRAFT: EJ to reword -->
+      <p>You do not have to do this alone. These three Penn State offices work with student founders, and each one starts with a single message or form.</p>
+      <ul class="contacts">
+        <li class="contacts__item">
+          <span class="contacts__who">Entrepreneur Assistance Clinic</span>
+          <span class="contacts__how">Free legal help. Start with the online intake form described on the <a href="{{ '/resources/entrepreneur-assistance-clinic/' | relative_url }}">clinic's step page</a>.</span>
+        </li>
+        <li class="contacts__item">
+          <span class="contacts__who">Small Business Development Center</span>
+          <span class="contacts__how">Free consulting. Email <a href="mailto:sbdc@psu.edu">sbdc@psu.edu</a>.</span>
+        </li>
+        <li class="contacts__item">
+          <span class="contacts__who">Happy Valley LaunchBox</span>
+          <span class="contacts__how">Accelerator programs and mentoring. Email <a href="mailto:launchbox@psu.edu">launchbox@psu.edu</a>.</span>
+        </li>
+      </ul>
+      <!-- TODO: EJ decide whether to add a way for readers to contact you about the guide (corrections, questions). -->
+    </div>
+    <div>
+      <h2 id="begin-heading">Before you begin</h2>
+      <ul class="link-list">
+        <li><a href="{{ '/about/' | relative_url }}">About This Guide</a><span>What it covers, who it is for, and how to use it</span></li>
+        <li><a href="{{ '/contents/' | relative_url }}">Table of Contents</a><span>Every page in the guide, on one page</span></li>
+        <li><a href="{{ '/glossary/' | relative_url }}">Glossary</a><span>Business and legal terms in plain language</span></li>
+        <li><a href="{{ '/turn-it-into-experience/' | relative_url }}">Turn It Into Experience</a><span>Your resume entry and interview answer</span></li>
+      </ul>
+    </div>
+  </section>
+
+</div>

@@ -1,0 +1,524 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T03:31:31+00:00",
+  "title": "Design System: From Project to Company",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "tonalRamp": [
+          "#14181c",
+          "#45505a",
+          "oklch(60% 0.018 220)",
+          "oklch(72% 0.014 190)",
+          "#c7d0cb",
+          "oklch(92% 0.008 160)",
+          "#f3f6f4",
+          "#ffffff"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Panel",
+        "canonical": "oklch(97% 0.004 157.2)",
+        "tonalRamp": [
+          "#14181c",
+          "#45505a",
+          "oklch(60% 0.018 220)",
+          "oklch(72% 0.014 190)",
+          "#c7d0cb",
+          "oklch(92% 0.008 160)",
+          "#f3f6f4",
+          "#ffffff"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(20.7% 0.01 248.3)",
+        "tonalRamp": [
+          "#14181c",
+          "#45505a",
+          "oklch(60% 0.018 220)",
+          "oklch(72% 0.014 190)",
+          "#c7d0cb",
+          "oklch(92% 0.008 160)",
+          "#f3f6f4",
+          "#ffffff"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Secondary Ink",
+        "canonical": "oklch(42.5% 0.022 245.8)",
+        "tonalRamp": [
+          "#14181c",
+          "#45505a",
+          "oklch(60% 0.018 220)",
+          "oklch(72% 0.014 190)",
+          "#c7d0cb",
+          "oklch(92% 0.008 160)",
+          "#f3f6f4",
+          "#ffffff"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(84.9% 0.012 162)",
+        "tonalRamp": [
+          "#14181c",
+          "#45505a",
+          "oklch(60% 0.018 220)",
+          "oklch(72% 0.014 190)",
+          "#c7d0cb",
+          "oklch(92% 0.008 160)",
+          "#f3f6f4",
+          "#ffffff"
+        ]
+      },
+      "green": {
+        "role": "primary",
+        "displayName": "Solder Mask Green",
+        "canonical": "oklch(42.2% 0.087 162.3)",
+        "tonalRamp": [
+          "oklch(22% 0.05 163)",
+          "#0a4a33",
+          "#0d5c3f",
+          "#8fbfa9",
+          "#b8dccb",
+          "#cfe3d9",
+          "#e6f0eb",
+          "oklch(98% 0.006 160)"
+        ]
+      },
+      "green-deep": {
+        "role": "primary",
+        "displayName": "Deep Solder Mask",
+        "canonical": "oklch(36.4% 0.073 163.2)",
+        "tonalRamp": [
+          "oklch(22% 0.05 163)",
+          "#0a4a33",
+          "#0d5c3f",
+          "#8fbfa9",
+          "#b8dccb",
+          "#cfe3d9",
+          "#e6f0eb",
+          "oklch(98% 0.006 160)"
+        ]
+      },
+      "green-tint": {
+        "role": "primary",
+        "displayName": "Green Tint",
+        "canonical": "oklch(94.6% 0.013 164.8)",
+        "tonalRamp": [
+          "oklch(22% 0.05 163)",
+          "#0a4a33",
+          "#0d5c3f",
+          "#8fbfa9",
+          "#b8dccb",
+          "#cfe3d9",
+          "#e6f0eb",
+          "oklch(98% 0.006 160)"
+        ]
+      },
+      "green-line": {
+        "role": "primary",
+        "displayName": "Green Line",
+        "canonical": "oklch(76.4% 0.06 165)",
+        "tonalRamp": [
+          "oklch(22% 0.05 163)",
+          "#0a4a33",
+          "#0d5c3f",
+          "#8fbfa9",
+          "#b8dccb",
+          "#cfe3d9",
+          "#e6f0eb",
+          "oklch(98% 0.006 160)"
+        ]
+      },
+      "silk": {
+        "role": "primary",
+        "displayName": "Silkscreen White",
+        "tonalRamp": [
+          "#14181c",
+          "#45505a",
+          "oklch(60% 0.018 220)",
+          "oklch(72% 0.014 190)",
+          "#c7d0cb",
+          "oklch(92% 0.008 160)",
+          "#f3f6f4",
+          "#ffffff"
+        ]
+      },
+      "silk-2": {
+        "role": "primary",
+        "displayName": "Silkscreen Grey Green",
+        "canonical": "oklch(89.8% 0.025 164.4)",
+        "tonalRamp": [
+          "oklch(22% 0.05 163)",
+          "#0a4a33",
+          "#0d5c3f",
+          "#8fbfa9",
+          "#b8dccb",
+          "#cfe3d9",
+          "#e6f0eb",
+          "oklch(98% 0.006 160)"
+        ]
+      },
+      "pad": {
+        "role": "primary",
+        "displayName": "Pin Pad",
+        "canonical": "oklch(86.4% 0.045 165.1)",
+        "tonalRamp": [
+          "oklch(22% 0.05 163)",
+          "#0a4a33",
+          "#0d5c3f",
+          "#8fbfa9",
+          "#b8dccb",
+          "#cfe3d9",
+          "#e6f0eb",
+          "oklch(98% 0.006 160)"
+        ]
+      },
+      "copper": {
+        "role": "secondary",
+        "displayName": "Copper",
+        "canonical": "oklch(48.1% 0.11 54.8)",
+        "tonalRamp": [
+          "oklch(15% 0.05 56)",
+          "oklch(25% 0.07 56)",
+          "oklch(35% 0.09 56)",
+          "oklch(45% 0.11 56)",
+          "oklch(58% 0.104 56)",
+          "oklch(72% 0.076 56)",
+          "oklch(86% 0.048 56)",
+          "oklch(95% 0.03 56)"
+        ]
+      },
+      "copper-tint": {
+        "role": "secondary",
+        "displayName": "Copper Tint",
+        "canonical": "oklch(95.2% 0.018 64.9)",
+        "tonalRamp": [
+          "oklch(15% 0.05 56)",
+          "oklch(25% 0.07 56)",
+          "oklch(35% 0.09 56)",
+          "oklch(45% 0.11 56)",
+          "oklch(58% 0.104 56)",
+          "oklch(72% 0.076 56)",
+          "oklch(86% 0.048 56)",
+          "oklch(95% 0.03 56)"
+        ]
+      },
+      "copper-line": {
+        "role": "secondary",
+        "displayName": "Copper Line",
+        "canonical": "oklch(72% 0.082 64.1)",
+        "tonalRamp": [
+          "oklch(15% 0.05 56)",
+          "oklch(25% 0.07 56)",
+          "oklch(35% 0.09 56)",
+          "oklch(45% 0.11 56)",
+          "oklch(58% 0.104 56)",
+          "oklch(72% 0.076 56)",
+          "oklch(86% 0.048 56)",
+          "oklch(95% 0.03 56)"
+        ]
+      },
+      "focus-on-green": {
+        "role": "tertiary",
+        "displayName": "Signal Yellow",
+        "canonical": "oklch(89.2% 0.157 93)",
+        "tonalRamp": [
+          "oklch(15% 0.067 92)",
+          "oklch(25% 0.093 92)",
+          "oklch(35% 0.12 92)",
+          "oklch(45% 0.147 92)",
+          "oklch(58% 0.139 92)",
+          "oklch(72% 0.101 92)",
+          "oklch(86% 0.064 92)",
+          "oklch(95% 0.04 92)"
+        ]
+      },
+      "amber-ink": {
+        "role": "tertiary",
+        "displayName": "Placeholder Amber Ink",
+        "canonical": "oklch(45.4% 0.1 68.1)",
+        "tonalRamp": [
+          "oklch(15% 0.054 80)",
+          "oklch(25% 0.076 80)",
+          "oklch(35% 0.098 80)",
+          "oklch(45% 0.119 80)",
+          "oklch(58% 0.113 80)",
+          "oklch(72% 0.082 80)",
+          "oklch(86% 0.052 80)",
+          "oklch(95% 0.033 80)"
+        ]
+      },
+      "amber-tint": {
+        "role": "tertiary",
+        "displayName": "Placeholder Amber Tint",
+        "canonical": "oklch(96.8% 0.041 90.2)",
+        "tonalRamp": [
+          "oklch(15% 0.054 80)",
+          "oklch(25% 0.076 80)",
+          "oklch(35% 0.098 80)",
+          "oklch(45% 0.119 80)",
+          "oklch(58% 0.113 80)",
+          "oklch(72% 0.082 80)",
+          "oklch(86% 0.052 80)",
+          "oklch(95% 0.033 80)"
+        ]
+      },
+      "amber-line": {
+        "role": "tertiary",
+        "displayName": "Placeholder Amber Line",
+        "canonical": "oklch(72.8% 0.138 89.7)",
+        "tonalRamp": [
+          "oklch(15% 0.054 80)",
+          "oklch(25% 0.076 80)",
+          "oklch(35% 0.098 80)",
+          "oklch(45% 0.119 80)",
+          "oklch(58% 0.113 80)",
+          "oklch(72% 0.082 80)",
+          "oklch(86% 0.052 80)",
+          "oklch(95% 0.033 80)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Landing hero title only."
+      },
+      "part-id": {
+        "displayName": "Part ID",
+        "purpose": "Resource code in the green band; the largest mark on a resource page."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page H1s, part title names, landing section H2s."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Content H2s, opened by a 2px ink rule."
+      },
+      "title-sm": {
+        "displayName": "Title Small",
+        "purpose": "H3s; abstract question headings in green."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading text at a 58ch measure."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase tracked Archivo for field names, captions, callout labels, band codes, the revision line."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "color-shift",
+        "value": "120ms ease-out",
+        "purpose": "Color, background, border, and underline thickness changes on links, buttons, step cards, and diagram blocks."
+      },
+      {
+        "name": "smooth-scroll",
+        "value": "scroll-behavior: smooth",
+        "purpose": "In-page anchor scrolling, only under prefers-reduced-motion: no-preference."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "30rem"
+      },
+      {
+        "name": "phone",
+        "value": "40rem"
+      },
+      {
+        "name": "glossary",
+        "value": "48rem"
+      },
+      {
+        "name": "footer",
+        "value": "52rem"
+      },
+      {
+        "name": "home",
+        "value": "60rem"
+      },
+      {
+        "name": "rail",
+        "value": "64rem"
+      }
+    ],
+    "focus": [
+      {
+        "name": "focus-ring",
+        "value": "outline: 3px solid #0d5c3f; outline-offset: 2px",
+        "purpose": "Default focus on white."
+      },
+      {
+        "name": "focus-ring-on-green",
+        "value": "outline: 3px solid #ffd84d; outline-offset: 2px",
+        "purpose": "Focus inside the band and the hero."
+      }
+    ],
+    "ornament": [
+      {
+        "name": "pin-pad-strip",
+        "value": "border-bottom: 6px solid #0a4a33; ::after 6px tall repeating-linear-gradient(90deg, transparent 0 14px, #b8dccb 14px 24px) at opacity 0.55",
+        "purpose": "Lower edge of every green band and the landing hero."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main action on green, landing hero only (Start the roadmap).",
+      "html": "<div class=\"ds-on-green\"><a class=\"ds-btn ds-btn-primary\" href=\"#\">Start the roadmap<svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7.5 4l6 6-6 6\"/></svg></a></div>",
+      "css": ".ds-on-green{background:var(--green,#0d5c3f);padding:24px;} .ds-btn{display:inline-flex;align-items:center;gap:8px;min-height:3rem;padding:0 1.5rem;border:2px solid #ffffff;border-radius:3px;font-family:Archivo,'Public Sans',system-ui,sans-serif;font-weight:750;text-decoration:none;transition:background-color 120ms ease-out,color 120ms ease-out;} .ds-btn svg{width:1.15em;height:1.15em;} .ds-btn:focus-visible{outline:3px solid #ffd84d;outline-offset:2px;} .ds-btn-primary{background:#ffffff;color:#0a4a33;} .ds-btn-primary:hover{background:#e6f0eb;color:#0a4a33;}"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Secondary action on green (About this guide).",
+      "html": "<div class=\"ds-on-green\"><a class=\"ds-btn ds-btn-quiet\" href=\"#\">About this guide</a></div>",
+      "css": ".ds-on-green{background:var(--green,#0d5c3f);padding:24px;} .ds-btn{display:inline-flex;align-items:center;gap:8px;min-height:3rem;padding:0 1.5rem;border:2px solid #ffffff;border-radius:3px;font-family:Archivo,'Public Sans',system-ui,sans-serif;font-weight:750;text-decoration:none;transition:background-color 120ms ease-out,color 120ms ease-out;} .ds-btn svg{width:1.15em;height:1.15em;} .ds-btn:focus-visible{outline:3px solid #ffd84d;outline-offset:2px;} .ds-btn-quiet{background:transparent;color:#ffffff;} .ds-btn-quiet:hover{background:#0a4a33;color:#ffffff;}"
+    },
+    {
+      "name": "Primary Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Running head links with numbered pins and a 3px bottom bar for the current section.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\">Home</a><a href=\"#\" aria-current=\"true\"><span class=\"ds-pin\">1</span>Get Set Up Legally</a><a href=\"#\"><span class=\"ds-pin\">2</span>Build the Business</a></nav>",
+      "css": ".ds-nav{display:flex;flex-wrap:wrap;gap:4px 8px;border-bottom:1px solid #c7d0cb;background:#ffffff;} .ds-nav a{display:inline-flex;align-items:center;gap:8px;min-height:2.75rem;padding:0 12px;border-bottom:3px solid transparent;color:#14181c;font-family:Archivo,sans-serif;font-size:.9375rem;font-weight:600;text-decoration:none;} .ds-nav a:hover{color:#0d5c3f;border-bottom-color:#c7d0cb;} .ds-nav a[aria-current]{color:#0d5c3f;border-bottom-color:#0d5c3f;font-weight:750;} .ds-nav a:focus-visible{outline:3px solid #0d5c3f;outline-offset:2px;} .ds-pin{display:inline-grid;place-items:center;min-width:1.375rem;height:1.375rem;padding:0 .3rem;border-radius:2px;background:#0d5c3f;color:#ffffff;font-size:.75rem;font-weight:800;font-variant-numeric:tabular-nums;}"
+    },
+    {
+      "name": "Header Band",
+      "kind": "custom",
+      "refersTo": "band",
+      "description": "Green part band with breadcrumb, large part ID, step counter, and the pin-pad strip.",
+      "html": "<div class=\"ds-band\"><div class=\"ds-band-inner\"><ol class=\"ds-crumb\"><li><a href=\"#\">Home</a></li><li><a href=\"#\">Get Set Up Legally</a></li></ol><p class=\"ds-part\"><span class=\"ds-part-id\">Part ID</span><span class=\"ds-part-step\">Step 1 of 6</span></p></div></div>",
+      "css": ".ds-band{position:relative;background:#0d5c3f;color:#ffffff;border-bottom:6px solid #0a4a33;margin-bottom:12px;} .ds-band::after{content:'';position:absolute;left:0;right:0;bottom:-6px;height:6px;background:repeating-linear-gradient(90deg,transparent 0 14px,#b8dccb 14px 24px);opacity:.55;} .ds-band-inner{padding:16px 24px;display:flex;flex-wrap:wrap;gap:8px 24px;} .ds-crumb{list-style:none;margin:0;padding:0;display:flex;gap:12px;font-family:Archivo,sans-serif;font-size:.9375rem;font-weight:600;} .ds-crumb a{color:#ffffff;text-underline-offset:.2em;} .ds-crumb a:hover{text-decoration-thickness:2px;} .ds-crumb a:focus-visible{outline:3px solid #ffd84d;outline-offset:2px;} .ds-part{flex-basis:100%;margin:0;display:flex;justify-content:space-between;align-items:baseline;font-family:Archivo,sans-serif;} .ds-part-id{font-size:2.5rem;font-weight:800;line-height:1;letter-spacing:.01em;text-transform:uppercase;} .ds-part-step{font-size:.8125rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#cfe3d9;}"
+    },
+    {
+      "name": "Identifying Information Table",
+      "kind": "card",
+      "refersTo": "spec-row-label",
+      "description": "Ruled datasheet spec block directly under each resource H1; copper on price and fee lines only.",
+      "html": "<table class=\"ds-spec\"><caption><span class=\"ds-tag\">Table 1.</span> Identifying information</caption><tbody><tr><th scope=\"row\">URL</th><td><a href=\"#\">Business Filing Services</a> <span class=\"ds-url\">file.dos.pa.gov</span></td></tr><tr><th scope=\"row\">Publisher</th><td>Pennsylvania Department of State</td></tr><tr><th scope=\"row\">Cost</th><td><span class=\"ds-price\">$125 filing fee</span></td></tr><tr><th scope=\"row\">Last verified</th><td><span class=\"ds-pending\">Not yet confirmed</span></td></tr></tbody></table>",
+      "css": ".ds-spec{width:100%;border-collapse:collapse;border-top:3px solid #14181c;border-bottom:1px solid #14181c;font-family:'Public Sans',system-ui,sans-serif;font-size:1.0625rem;color:#14181c;font-variant-numeric:tabular-nums;} .ds-spec caption{caption-side:top;text-align:left;padding-bottom:8px;font-family:Archivo,sans-serif;font-size:.8125rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;} .ds-tag{color:#0d5c3f;font-weight:800;} .ds-spec th,.ds-spec td{padding:12px 16px 12px 0;border-bottom:1px solid #c7d0cb;text-align:left;vertical-align:top;} .ds-spec tr:last-child>*{border-bottom:0;} .ds-spec th{width:9.5rem;font-family:Archivo,sans-serif;font-size:.8125rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#45505a;} .ds-spec a{color:#0d5c3f;font-weight:600;text-underline-offset:.2em;} .ds-spec a:hover{color:#0a4a33;text-decoration-thickness:2px;} .ds-spec a:focus-visible{outline:3px solid #0d5c3f;outline-offset:2px;} .ds-url{color:#45505a;font-size:.9375rem;} .ds-price{color:#8c4a12;font-weight:650;} .ds-pending{padding:0 8px;border:1px dashed #45505a;border-radius:3px;color:#45505a;font-style:italic;}"
+    },
+    {
+      "name": "Part Title",
+      "kind": "custom",
+      "refersTo": "part-tile",
+      "description": "H1 with a flat green step tile.",
+      "html": "<h1 class=\"ds-pt\"><span class=\"ds-tile\"><span class=\"ds-tile-label\">Step</span><span class=\"ds-tile-num\">2</span></span><span class=\"ds-pt-name\">Business Filing Services</span></h1>",
+      "css": ".ds-pt{display:grid;grid-template-columns:auto 1fr;gap:24px;margin:0;font-family:Archivo,sans-serif;color:#14181c;} .ds-tile{display:grid;align-content:center;justify-items:center;width:5rem;height:5rem;border-radius:3px;background:#0d5c3f;color:#ffffff;} .ds-tile-label{font-size:.6875rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#cfe3d9;} .ds-tile-num{font-size:2.5rem;font-weight:800;line-height:1;font-variant-numeric:tabular-nums;} .ds-pt-name{align-self:center;font-size:2.125rem;font-weight:800;letter-spacing:-.02em;line-height:1.15;}"
+    },
+    {
+      "name": "Deadline Callout",
+      "kind": "custom",
+      "refersTo": "callout-deadline",
+      "description": "Green tint callout; the label word and icon carry the meaning.",
+      "html": "<div class=\"ds-callout ds-deadline\"><p class=\"ds-label\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"4.5\" width=\"14\" height=\"12.5\" rx=\"1\"/><path d=\"M3 8.5h14M7 2.5v4M13 2.5v4M7 12h2\"/></svg>Deadline</p><p class=\"ds-text\">The annual report is due September 30, starting the year after formation.</p></div>",
+      "css": ".ds-callout{display:grid;grid-template-columns:7.5rem 1fr;gap:4px 16px;padding:12px 16px;border:1px solid #c7d0cb;border-radius:3px;background:#f3f6f4;font-family:'Public Sans',sans-serif;color:#14181c;} .ds-callout p{margin:0;} .ds-label{display:flex;align-items:center;gap:8px;font-family:Archivo,sans-serif;font-size:.8125rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;line-height:1.6rem;} .ds-label svg{width:1.15em;height:1.15em;} .ds-text{max-width:58ch;line-height:1.6;} .ds-deadline{background:#e6f0eb;border-color:#8fbfa9;} .ds-deadline .ds-label{color:#0d5c3f;}"
+    },
+    {
+      "name": "Cost Callout",
+      "kind": "custom",
+      "refersTo": "callout-cost",
+      "description": "Copper tint callout for money notes.",
+      "html": "<div class=\"ds-callout ds-cost\"><p class=\"ds-label\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10.5 3H17v6.5l-7.5 7.5L3 10.5Z\"/><circle cx=\"13.5\" cy=\"6.5\" r=\"1\"/></svg>Cost</p><p class=\"ds-text\">$125 one time state filing fee.</p></div>",
+      "css": ".ds-callout{display:grid;grid-template-columns:7.5rem 1fr;gap:4px 16px;padding:12px 16px;border:1px solid #c7d0cb;border-radius:3px;background:#f3f6f4;font-family:'Public Sans',sans-serif;color:#14181c;} .ds-callout p{margin:0;} .ds-label{display:flex;align-items:center;gap:8px;font-family:Archivo,sans-serif;font-size:.8125rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;line-height:1.6rem;} .ds-label svg{width:1.15em;height:1.15em;} .ds-text{max-width:58ch;line-height:1.6;} .ds-cost{background:#f8ede3;border-color:#c99a6e;} .ds-cost .ds-label{color:#8c4a12;}"
+    },
+    {
+      "name": "Warning Callout",
+      "kind": "custom",
+      "refersTo": "callout-warning",
+      "description": "White box with a 2px ink border; no amber.",
+      "html": "<div class=\"ds-callout ds-warning\"><p class=\"ds-label\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 3 18 17H2Z\"/><path d=\"M10 8.5v4M10 14.75v.01\"/></svg>Warning</p><p class=\"ds-text\">This guide is not legal or tax advice.</p></div>",
+      "css": ".ds-callout{display:grid;grid-template-columns:7.5rem 1fr;gap:4px 16px;padding:12px 16px;border:1px solid #c7d0cb;border-radius:3px;background:#f3f6f4;font-family:'Public Sans',sans-serif;color:#14181c;} .ds-callout p{margin:0;} .ds-label{display:flex;align-items:center;gap:8px;font-family:Archivo,sans-serif;font-size:.8125rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;line-height:1.6rem;} .ds-label svg{width:1.15em;height:1.15em;} .ds-text{max-width:58ch;line-height:1.6;} .ds-warning{background:#ffffff;border:2px solid #14181c;}"
+    },
+    {
+      "name": "Step Navigation Card",
+      "kind": "card",
+      "refersTo": "step-nav-link",
+      "description": "Next step card; fills green on hover.",
+      "html": "<a class=\"ds-step\" href=\"#\"><span class=\"ds-dir\">Next step</span><span class=\"ds-title\">IRS Employer Identification Number</span><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7.5 4l6 6-6 6\"/></svg></a>",
+      "css": ".ds-step{display:grid;grid-template-columns:1fr auto;column-gap:12px;align-items:center;max-width:22rem;padding:16px;border:1px solid #14181c;border-radius:3px;color:#14181c;background:#ffffff;text-align:right;text-decoration:none;transition:background-color 120ms ease-out,color 120ms ease-out;} .ds-step svg{grid-column:2;grid-row:1/span 2;width:1.5rem;height:1.5rem;color:#0d5c3f;} .ds-dir{grid-column:1;font-family:Archivo,sans-serif;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#45505a;} .ds-title{grid-column:1;font-family:Archivo,sans-serif;font-weight:700;line-height:1.3;} .ds-step:hover{background:#0d5c3f;border-color:#0d5c3f;color:#ffffff;} .ds-step:hover .ds-dir,.ds-step:hover svg{color:#cfe3d9;} .ds-step:focus-visible{outline:3px solid #0d5c3f;outline-offset:2px;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Component Datasheet",
+    "overview": "Every resource in the guide is documented the way an electronic part is documented: a solder mask green header band carrying the part ID, a ruled Identifying Information table in a fixed position, then the description. The reader is an engineering student who already reads datasheets fluently; the system borrows that literacy so legal and business steps feel like parts to be specified, not paperwork to be feared. Consistency is the craft: the same band, the same table, the same labels, in the same order, on every resource page.\n\nThe page is a white reading ground with near black ink. Green is structural, never decorative: header bands, section opener tiles, numbered pins, the active rail in the contents sidebar, link color, and the focus ring. Copper is a single semantic signal reserved for prices and fees. Depth comes from rules, not shadows: a heavy 3px top rule opens every table and list, hairlines separate rows, and a pin-pad strip under each green band is the one ornament the world allows.\n\nDensity is that of a reference document: a 17px body at a 58ch measure, compact uppercase Archivo labels, tabular numerals, and a sticky contents rail from 1024px. Print is a first class output: bands and tiles drop to black outlines and link addresses are written out.",
+    "keyCharacteristics": [
+      "White paper, near black ink, solder mask green for structure, copper only for money.",
+      "Ruled spec tables: 3px ink top rule, 1px hairline rows, uppercase tracked Archivo row labels.",
+      "Green header band with the part ID set large and a pin-pad strip along its lower edge.",
+      "Flat surfaces: no drop shadows anywhere; hierarchy comes from rules, tint panels, and weight.",
+      "Small, consistent corners (3px), tighter still on pins (2px).",
+      "Authored 20px line icons on a 1.75 stroke; the label word always travels with the icon."
+    ],
+    "rules": [
+      {
+        "name": "The Copper Is Money Rule",
+        "body": "Copper marks a price, a fee, or the word Free in a cost line, and nothing else. It is never a link color, a heading color, or an accent.",
+        "section": "colors"
+      },
+      {
+        "name": "The Green Is Structure Rule",
+        "body": "Green marks where the reader is and what opens a section: bands, tiles, pins, the active rail, links. It is never a large decorative fill inside the reading column.",
+        "section": "colors"
+      },
+      {
+        "name": "The Word Carries It Rule",
+        "body": "Every color signal travels with a word and an icon (Deadline, Cost, Warning; Step 3 of 6). Color only reinforces meaning; it never carries it alone. Every text and background pair meets WCAG 2.1 AA.",
+        "section": "colors"
+      },
+      {
+        "name": "The Stamped Label Rule",
+        "body": "Labels are Archivo, uppercase, 700 to 800, tracked 0.06em to 0.08em, at 0.8125rem or smaller. They name a field or a state; they never sit above a heading as a decorative tagline.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Figures Rule",
+        "body": "Any number a reader compares (step numbers, pins, prices, table values) is set with tabular numerals.",
+        "section": "typography"
+      },
+      {
+        "name": "The Ruled Not Raised Rule",
+        "body": "Hierarchy is drawn with rules and tints, never shadows. A new container gets a hairline or a heavy top rule, not elevation.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do open every table, ruled list, and footer with a 3px ink top rule and divide rows with 1px hairlines (`rule`).",
+      "Do put the Identifying Information table directly under the H1, with the same four labels in the same order, on every resource page.",
+      "Do set field names in Archivo uppercase at 0.8125rem, 700, tracked 0.06em to 0.08em.",
+      "Do color price and fee lines copper (`copper`) and leave conditions in ink.",
+      "Do pair every colored callout with its label word and authored icon.",
+      "Do use a 3px solid green focus ring at 2px offset on white, and signal yellow (`focus-on-green`) inside green bands.",
+      "Do keep reading text at 17px with a 58ch measure and line height 1.6.",
+      "Do keep corners at 3px (2px on pins) and transitions at 120ms ease out on color only."
+    ],
+    "donts": [
+      "Don't add drop shadows to tiles, cards, callouts, or buttons; depth is drawn with rules.",
+      "Don't use copper for links, headings, or emphasis that is not money.",
+      "Don't use amber in the reading palette; it exists only for the TODO placeholder.",
+      "Don't fill large areas of the reading column with green; green is for bands, tiles, pins, and state.",
+      "Don't place small uppercase taglines above headings; labels name fields and states only.",
+      "Don't use Penn State logos or an official university look; a reader must not mistake this for a university page."
+    ]
+  }
+}

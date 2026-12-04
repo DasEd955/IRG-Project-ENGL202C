@@ -1,0 +1,26 @@
+<header class="site-header" id="top">
+  <div class="site-header__inner">
+    <a class="site-title" href="{{ '/' | relative_url }}">
+      <span class="site-title__mark">{% include icon.html name="chip" %}</span>
+      <span class="site-title__text">{{ site.title }}</span>
+    </a>
+    <nav class="primary-nav" aria-label="Primary">
+      <ul class="primary-nav__list">
+        {%- for item in site.data.nav %}
+        {%- assign current = "" %}
+        {%- if page.url == item.url %}{% assign current = "page" %}
+        {%- elsif item.section and page.section == item.section %}{% assign current = "true" %}
+        {%- endif %}
+        <li>
+          <a class="primary-nav__link" href="{{ item.url | relative_url }}"{% if current != "" %} aria-current="{{ current }}"{% endif %}>
+            {%- if item.number -%}
+            <span class="pin"><span class="visually-hidden">Section </span>{{ item.number }}</span>
+            {%- endif -%}
+            {{ item.title }}
+          </a>
+        </li>
+        {%- endfor %}
+      </ul>
+    </nav>
+  </div>
+</header>

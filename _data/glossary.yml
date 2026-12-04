@@ -1,0 +1,160 @@
+# Glossary terms, in alphabetical order.
+# DRAFT: EJ to reword. Every definition uses only facts from the abstracts or
+# general definitions; check each one before submitting.
+#   id:         anchor used in links, for example /glossary/#ein
+#   term:       the word or phrase as readers see it
+#   expansion:  optional full form of an acronym
+#   see:        optional resource page where the term matters most
+
+- id: accelerator
+  term: "Accelerator"
+  definition: >-
+    A program that supports early stage startups for a set period, usually with
+    mentoring, deadlines, and a group of other founders called a cohort. Some
+    accelerators also give funding. Happy Valley LaunchBox runs accelerator
+    programs for Penn State founders.
+  see: /resources/happy-valley-launchbox/
+
+- id: annual-report
+  term: "Annual report"
+  definition: >-
+    A short yearly filing that keeps your LLC in compliance with Pennsylvania.
+    It costs $7 and is due September 30 every year, starting the calendar year
+    after you form your LLC. Starting in 2027, missing it can get your LLC
+    dissolved.
+  see: /resources/pa-business-filing-services/
+
+- id: certificate-of-organization
+  term: "Certificate of Organization"
+  definition: >-
+    The document you file with the Pennsylvania Department of State to legally
+    create your LLC (Form DSCB:15-8821). The state charges a one time fee of
+    $125. After approval, your LLC has a public record with its formation date.
+  see: /resources/pa-business-filing-services/
+
+- id: crop
+  term: "Commercial Registered Office Provider"
+  expansion: "CROP"
+  definition: >-
+    A business that lets your LLC use its Pennsylvania address as the
+    registered office, for a fee set by the provider. It is the safer choice
+    for out of state students who have no permanent Pennsylvania address.
+    Business Filing Services lists providers under its CROP tab.
+  see: /resources/pa-business-filing-services/
+
+- id: docketing-statement
+  term: "Docketing statement"
+  definition: >-
+    A form you file together with your Certificate of Organization. It gives
+    the Department of State basic information about your new business for its
+    records.
+  see: /resources/pa-business-filing-services/
+
+- id: ein
+  term: "EIN"
+  expansion: "Employer Identification Number"
+  definition: >-
+    A nine digit federal tax ID that the Internal Revenue Service (IRS) issues
+    to a business. It works like a Social Security number for your LLC. Banks
+    usually ask for it when you open a business bank account. Applying on
+    IRS.gov is free.
+  see: /resources/irs-ein-online-application/
+
+- id: equity
+  term: "Equity"
+  definition: >-
+    Ownership in a company, usually stated as a percentage. An equity split is
+    how ownership is divided among founders. When a program takes no equity, it
+    does not ask for any ownership of your company in return for its help.
+
+- id: founder-agreement
+  term: "Founder agreement"
+  definition: >-
+    A written agreement between cofounders that sets out who owns what, who
+    does what, and what happens if someone leaves. It is far easier to sign
+    before your project has any value.
+  see: /resources/entrepreneur-assistance-clinic/
+
+- id: itin
+  term: "ITIN"
+  expansion: "Individual Taxpayer Identification Number"
+  definition: >-
+    A tax processing number the IRS issues to people who need a U.S. taxpayer
+    identification number but cannot get a Social Security number, such as some
+    international students. The responsible party on an EIN application must
+    have either an SSN or an ITIN.
+  see: /resources/irs-ein-online-application/
+
+- id: keystone-login
+  term: "Keystone Login"
+  definition: >-
+    A free Pennsylvania account for state online services. You need one to file
+    your Certificate of Organization and your annual report on Business Filing
+    Services.
+  see: /resources/pa-business-filing-services/
+
+- id: llc
+  term: "LLC"
+  expansion: "Limited liability company"
+  definition: >-
+    A business structure that is legally separate from its owners, who are
+    called members. In general, an LLC keeps business debts and legal claims
+    apart from the owners' personal assets. In Pennsylvania you form one by
+    filing a Certificate of Organization.
+
+- id: member-managed
+  term: "Member managed and manager managed"
+  definition: >-
+    Two ways to run an LLC. In a member managed LLC, the owners (members) make
+    decisions and run the business themselves. In a manager managed LLC, the
+    members choose one or more managers to run it. The Entrepreneur Assistance
+    Clinic can help you choose.
+  see: /resources/entrepreneur-assistance-clinic/
+
+- id: mvp
+  term: "MVP"
+  expansion: "Minimum viable product"
+  definition: >-
+    The simplest version of your product that real users can try. It lets you
+    test whether your idea solves a real problem before you build more, and it
+    is how most founders land a first client.
+  see: /resources/happy-valley-launchbox/
+
+- id: operating-agreement
+  term: "Operating agreement"
+  definition: >-
+    A written agreement among the members of an LLC that sets out ownership,
+    how decisions are made, and how profits are shared. You keep it with your
+    own records; you do not file it with the state.
+  see: /resources/entrepreneur-assistance-clinic/
+
+- id: registered-office
+  term: "Registered office"
+  definition: >-
+    The Pennsylvania address on your Certificate of Organization where the
+    state can send official notices to your LLC. It becomes public record, so
+    do not use a dorm address.
+  see: /resources/pa-business-filing-services/
+
+- id: responsible-party
+  term: "Responsible party"
+  definition: >-
+    The person who controls or manages the business and is named on the EIN
+    application. For a student LLC, that is usually you, the founder. The
+    responsible party must provide a valid SSN or ITIN.
+  see: /resources/irs-ein-online-application/
+
+- id: sbdc
+  term: "SBDC"
+  expansion: "Small Business Development Center"
+  definition: >-
+    A free business consulting center. The Penn State SBDC serves Centre,
+    Clinton, Lycoming, and Mifflin counties, which include University Park.
+  see: /resources/penn-state-sbdc/
+
+- id: ssn
+  term: "SSN"
+  expansion: "Social Security number"
+  definition: >-
+    A nine digit number the U.S. government issues to citizens, permanent
+    residents, and some other residents who are allowed to work.

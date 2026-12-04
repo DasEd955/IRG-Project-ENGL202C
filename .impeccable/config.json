@@ -1,0 +1,143 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "_site/404.html"
+        ],
+        "createdAt": "2026-12-04T03:22:40.830Z",
+        "reason": "model decided: static scan of _site cannot resolve the baseurl stylesheet (/IRG-Project-ENGL202C/assets/css/main.css), so all roles read 16px; detect against the served pages reports no flat-type-hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "_site/about/index.html"
+        ],
+        "createdAt": "2026-12-04T03:22:40.955Z",
+        "reason": "model decided: static scan of _site cannot resolve the baseurl stylesheet (/IRG-Project-ENGL202C/assets/css/main.css), so all roles read 16px; detect against the served pages reports no flat-type-hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "_site/build-the-business/index.html"
+        ],
+        "createdAt": "2026-12-04T03:22:41.102Z",
+        "reason": "model decided: static scan of _site cannot resolve the baseurl stylesheet (/IRG-Project-ENGL202C/assets/css/main.css), so all roles read 16px; detect against the served pages reports no flat-type-hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "_site/contents/index.html"
+        ],
+        "createdAt": "2026-12-04T03:22:41.265Z",
+        "reason": "model decided: static scan of _site cannot resolve the baseurl stylesheet (/IRG-Project-ENGL202C/assets/css/main.css), so all roles read 16px; detect against the served pages reports no flat-type-hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "_site/cost-at-a-glance/index.html"
+        ],
+        "createdAt": "2026-12-04T03:22:41.407Z",
+        "reason": "model decided: static scan of _site cannot resolve the baseurl stylesheet (/IRG-Project-ENGL202C/assets/css/main.css), so all roles read 16px; detect against the served pages reports no flat-type-hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "_site/get-set-up-legally/index.html"
+        ],
+        "createdAt": "2026-12-04T03:22:41.587Z",
+        "reason": "model decided: static scan of _site cannot resolve the baseurl stylesheet (/IRG-Project-ENGL202C/assets/css/main.css), so all roles read 16px; detect against the served pages reports no flat-type-hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "_site/glossary/index.html"
+        ],
+        "createdAt": "2026-12-04T03:22:41.755Z",
+        "reason": "model decided: static scan of _site cannot resolve the baseurl stylesheet (/IRG-Project-ENGL202C/assets/css/main.css), so all roles read 16px; detect against the served pages reports no flat-type-hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "_site/index.html"
+        ],
+        "createdAt": "2026-12-04T03:22:41.917Z",
+        "reason": "model decided: static scan of _site cannot resolve the baseurl stylesheet (/IRG-Project-ENGL202C/assets/css/main.css), so all roles read 16px; detect against the served pages reports no flat-type-hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "_site/resources/entrepreneur-assistance-clinic/index.html"
+        ],
+        "createdAt": "2026-12-04T03:22:42.077Z",
+        "reason": "model decided: static scan of _site cannot resolve the baseurl stylesheet (/IRG-Project-ENGL202C/assets/css/main.css), so all roles read 16px; detect against the served pages reports no flat-type-hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "_site/resources/github-student-developer-pack/index.html"
+        ],
+        "createdAt": "2026-12-04T03:22:42.226Z",
+        "reason": "model decided: static scan of _site cannot resolve the baseurl stylesheet (/IRG-Project-ENGL202C/assets/css/main.css), so all roles read 16px; detect against the served pages reports no flat-type-hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "_site/resources/happy-valley-launchbox/index.html"
+        ],
+        "createdAt": "2026-12-04T03:22:42.375Z",
+        "reason": "model decided: static scan of _site cannot resolve the baseurl stylesheet (/IRG-Project-ENGL202C/assets/css/main.css), so all roles read 16px; detect against the served pages reports no flat-type-hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "_site/resources/irs-ein-online-application/index.html"
+        ],
+        "createdAt": "2026-12-04T03:22:42.535Z",
+        "reason": "model decided: static scan of _site cannot resolve the baseurl stylesheet (/IRG-Project-ENGL202C/assets/css/main.css), so all roles read 16px; detect against the served pages reports no flat-type-hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "_site/resources/pa-business-filing-services/index.html"
+        ],
+        "createdAt": "2026-12-04T03:22:42.670Z",
+        "reason": "model decided: static scan of _site cannot resolve the baseurl stylesheet (/IRG-Project-ENGL202C/assets/css/main.css), so all roles read 16px; detect against the served pages reports no flat-type-hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "_site/resources/penn-state-sbdc/index.html"
+        ],
+        "createdAt": "2026-12-04T03:22:42.795Z",
+        "reason": "model decided: static scan of _site cannot resolve the baseurl stylesheet (/IRG-Project-ENGL202C/assets/css/main.css), so all roles read 16px; detect against the served pages reports no flat-type-hierarchy"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "_site/turn-it-into-experience/index.html"
+        ],
+        "createdAt": "2026-12-04T03:22:42.930Z",
+        "reason": "model decided: static scan of _site cannot resolve the baseurl stylesheet (/IRG-Project-ENGL202C/assets/css/main.css), so all roles read 16px; detect against the served pages reports no flat-type-hierarchy"
+      }
+    ]
+  }
+}

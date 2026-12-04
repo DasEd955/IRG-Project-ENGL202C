@@ -1,0 +1,10 @@
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <ol class="breadcrumb__list">
+    <li><a href="{{ '/' | relative_url }}">Home</a></li>
+    {%- if page.collection == "resources" %}
+    {%- assign crumb_section = site.data.sections | where: "number", page.section | first %}
+    <li><a href="{{ crumb_section.url | relative_url }}">Section {{ crumb_section.number }}: {{ crumb_section.title }}</a></li>
+    {%- endif %}
+    <li><span aria-current="page">{{ page.short_title | default: page.title }}</span></li>
+  </ol>
+</nav>

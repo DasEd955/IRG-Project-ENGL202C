@@ -1,0 +1,17 @@
+# Primary navigation in the site header, in order.
+- title: "Home"
+  url: /
+- title: "About"
+  url: /about/
+- title: "Get Set Up Legally"
+  number: 1
+  url: /get-set-up-legally/
+  section: 1
+- title: "Build the Business"
+  number: 2
+  url: /build-the-business/
+  section: 2
+- title: "Turn It Into Experience"
+  url: /turn-it-into-experience/
+- title: "Glossary"
+  url: /glossary/

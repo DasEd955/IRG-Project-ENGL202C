@@ -1,0 +1,57 @@
+---
+layout: default
+---
+<article class="doc resource">
+  <h1 class="part-title">
+    <span class="part-title__tile" aria-hidden="true"><span class="part-title__label">Step</span><span class="part-title__num">{{ page.step }}</span></span>
+    <span class="visually-hidden">Step {{ page.step }}: </span>
+    <span class="part-title__name">{{ page.title }}</span>
+  </h1>
+
+  {% include spec-table.html resource=page %}
+
+  {%- if page.screenshot %}
+  <figure class="figure">
+    <img src="{{ page.screenshot.src | relative_url }}" alt="{{ page.screenshot.alt | escape }}" loading="lazy">
+    {%- if page.screenshot.caption %}
+    <figcaption><span class="caption-tag">Figure 1.</span> {{ page.screenshot.caption }}</figcaption>
+    {%- endif %}
+  </figure>
+  {%- endif %}
+
+  {%- if page.key_points %}
+  <section class="key-points" aria-labelledby="key-points-heading">
+    <h2 id="key-points-heading" class="key-points__heading">Before you start</h2>
+    <ul class="key-points__list">
+      {%- for point in page.key_points %}
+      {% include callout.html type=point.type text=point.text tag="li" %}
+      {%- endfor %}
+    </ul>
+  </section>
+  {%- endif %}
+
+  <section class="abstract" aria-labelledby="abstract-heading">
+    <h2 id="abstract-heading">Abstract</h2>
+    {%- comment -%}
+      The abstract is the Markdown body of the resource file, unchanged. When it has exactly
+      as many paragraphs as there are abstract_headings in _config.yml, a heading is placed
+      above each paragraph. Otherwise the text is shown as written.
+    {%- endcomment -%}
+    {%- assign abstract_parts = content | split: "</p>" %}
+    {%- assign abstract_paras = "" | split: "" %}
+    {%- for part in abstract_parts %}
+      {%- assign trimmed = part | strip %}
+      {%- if trimmed != "" %}{% assign abstract_paras = abstract_paras | push: trimmed %}{% endif %}
+    {%- endfor %}
+    {%- if site.abstract_headings_on and abstract_paras.size == site.abstract_headings.size %}
+      {%- for para in abstract_paras %}
+    <h3 id="{{ site.abstract_headings[forloop.index0] | slugify }}">{{ site.abstract_headings[forloop.index0] }}</h3>
+    {{ para }}</p>
+      {%- endfor %}
+    {%- else %}
+    {{ content }}
+    {%- endif %}
+  </section>
+
+  {% include step-nav.html %}
+</article>

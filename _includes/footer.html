@@ -1,0 +1,19 @@
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <div class="site-footer__doc">
+      <p class="site-footer__title">{{ site.title }}: {{ site.subtitle }}</p>
+      <p>By {{ site.author }}, {{ site.course }}, {{ site.school }}, {{ site.instructor }}.</p>
+      <p>An independent student project, not an official {{ site.school }} publication.</p>
+      <p class="site-footer__rev">Last updated <time datetime="{{ site.time | date: '%Y-%m-%d' }}">{{ site.time | date: "%B %-d, %Y" }}</time></p>
+    </div>
+    <div class="site-footer__notice">
+      <p class="site-footer__disclaimer"><strong>Disclaimer.</strong> {{ site.disclaimer }}</p>
+      <ul class="site-footer__links">
+        <li><a href="{{ '/contents/' | relative_url }}">Table of Contents</a></li>
+        <li><a href="{{ '/cost-at-a-glance/' | relative_url }}">Cost at a Glance</a></li>
+        <li><a href="{{ '/glossary/' | relative_url }}">Glossary</a></li>
+        <li><a href="#top">Back to top</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>

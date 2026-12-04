@@ -1,0 +1,63 @@
+# Site settings. Restart `bundle exec jekyll serve` after editing this file.
+
+title: "From Project to Company"
+subtitle: "A Penn State Student's Guide to Forming a Pennsylvania LLC"
+description: >-
+  An Internet Resource Guide that shows Penn State computing and engineering
+  students how to turn a project into a Pennsylvania LLC, a first client, and
+  experience they can defend in an interview.
+author: "Edward Hu"
+course: "ENGL 202C: Technical Writing"
+instructor: "Professor Moore"
+school: "Penn State"
+lang: en
+
+# GitHub Pages address: https://dased955.github.io/IRG-Project-ENGL202C/
+url: "https://dased955.github.io"
+baseurl: "/IRG-Project-ENGL202C"
+
+# Shown in the footer of every page.
+disclaimer: >-
+  This guide is for educational purposes and is not legal or tax advice.
+  Verify fees and deadlines on each official site.
+
+# Headings placed above the four paragraphs of each abstract, in order.
+# Set abstract_headings_on to false to show the abstracts as plain paragraphs.
+abstract_headings_on: true
+abstract_headings:
+  - "What it is"
+  - "What it covers"
+  - "Why it matters for you"
+  - "Tips for using it"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+collections:
+  resources:
+    output: true
+    permalink: /resources/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: resources
+    values:
+      layout: resource
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: page
+
+exclude:
+  - README.md
+  - PRODUCT.md
+  - DESIGN.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - scripts

@@ -1,0 +1,15 @@
+{%- comment -%} Authored line icons. Usage: {% include icon.html name="deadline" %} {%- endcomment -%}
+<svg class="icon icon--{{ include.name }}" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+{%- case include.name -%}
+{%- when "deadline" -%}<rect x="3" y="4.5" width="14" height="12.5" rx="1"/><path d="M3 8.5h14M7 2.5v4M13 2.5v4M7 12h2"/>
+{%- when "warning" -%}<path d="M10 3 18 17H2Z"/><path d="M10 8.5v4M10 14.75v.01"/>
+{%- when "cost" -%}<path d="M10.5 3H17v6.5l-7.5 7.5L3 10.5Z"/><circle cx="13.5" cy="6.5" r="1"/>
+{%- when "external" -%}<path d="M11 3h6v6M17 3l-8 8M14.5 12v4.5h-11v-11H8"/>
+{%- when "prev" -%}<path d="M12.5 4 6.5 10l6 6"/>
+{%- when "next" -%}<path d="M7.5 4l6 6-6 6"/>
+{%- when "up" -%}<path d="M4 12.5 10 6.5l6 6"/>
+{%- when "menu" -%}<path d="M3 5.5h14M3 10h14M3 14.5h9"/>
+{%- when "mail" -%}<rect x="2.5" y="4.5" width="15" height="11" rx="1"/><path d="m3 5.5 7 5.5 7-5.5"/>
+{%- when "chip" -%}<rect x="5" y="5" width="10" height="10" rx="1"/><path d="M8 2.5v2.5M12 2.5v2.5M8 15v2.5M12 15v2.5M2.5 8H5M2.5 12H5M15 8h2.5M15 12h2.5"/>
+{%- endcase -%}
+</svg>
