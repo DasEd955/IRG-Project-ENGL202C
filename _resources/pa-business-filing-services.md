@@ -14,7 +14,7 @@ last_verified: "" # TODO: EJ enter the month and year you last checked this site
 # Used in section tables and on the Cost at a Glance page.
 cost_summary: "$125 to form the LLC; $7 annual report due September 30 starting the year after formation"
 cost_tag: "$125, then $7 a year" # Short cost shown in the home page diagram
-outcome: "A registered Pennsylvania LLC with a public record" # DRAFT: EJ to reword
+outcome: "A registered Pennsylvania LLC with a public record"
 
 # Previous and next links at the bottom of the page.
 prev_page:
@@ -25,7 +25,6 @@ next_page:
   url: /resources/irs-ein-online-application/
 
 # Callouts shown above the abstract. type is cost, deadline, or warning.
-# DRAFT: EJ to reword
 key_points:
   - type: deadline
     text: "Your $7 annual report is due September 30 every year, starting the calendar year after formation. Starting in 2027, missing it can get your LLC dissolved."

@@ -66,7 +66,7 @@ The image appears as Figure 1 below the identifying information table.
 | Header menu | `_data/nav.yml` |
 | Footer text, disclaimer, author | `_config.yml` |
 
-Search the project for `DRAFT` and `TODO` to find text still waiting for your wording.
+All page text is final. Before you submit, search the content files (`.md`, `.html`, `.yml`) for en or em dashes, and check that every resource has a `last_verified` date.
 
 ## Preview locally
 

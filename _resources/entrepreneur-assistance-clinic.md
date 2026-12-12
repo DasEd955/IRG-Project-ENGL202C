@@ -9,12 +9,12 @@ website: "https://eac.launchbox.psu.edu"
 link_text: "Entrepreneur Assistance Clinic website"
 publisher: "Penn State Dickinson Law, in partnership with Invent Penn State"
 cost: "Free legal services; Free intake application; State filing fees still apply"
-last_verified: "" # TODO: EJ enter the month and year you last checked this site, for example "December 2026". Until then the page shows "Not yet confirmed."
+last_verified: "December 2026"
 
 # Used in section tables and on the Cost at a Glance page.
 cost_summary: "Free legal services (government filing fees still apply)"
 cost_tag: "Free legal help" # Short cost shown in the home page diagram
-outcome: "Free legal advice on your entity, filings, and founder agreements" # DRAFT: EJ to reword
+outcome: "Free legal advice on your entity, filings, and founder agreements"
 
 # Previous and next links at the bottom of the page.
 prev_page:
@@ -25,7 +25,6 @@ next_page:
   url: /resources/pa-business-filing-services/
 
 # Callouts shown above the abstract. type is cost, deadline, or warning.
-# DRAFT: EJ to reword
 key_points:
   - type: deadline
     text: "Submit the intake form before you file your Certificate of Organization with the state."

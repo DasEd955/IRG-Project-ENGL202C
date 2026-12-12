@@ -11,9 +11,7 @@ next_page:
   title: "Glossary"
   url: /glossary/
 ---
-<!-- DRAFT: EJ to reword -->
-
-Forming and running your LLC costs $125 to start and $7 a year after that. Every other resource in this guide is free, with two small exceptions noted below. All amounts are in U.S. dollars.
+Forming and running your LLC costs $125 to start and $7 a year after that. Every other resource in this guide is free, with two small exceptions listed below the table. All amounts are in U.S. dollars.
 
 {% assign steps = site.resources | sort: "step" %}
 <table class="spec spec--costs">

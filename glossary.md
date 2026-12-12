@@ -8,9 +8,9 @@ prev_page:
   title: "Cost at a Glance"
   url: /cost-at-a-glance/
 ---
-<!-- DRAFT: EJ to reword. Definitions live in _data/glossary.yml. -->
+<!-- Definitions live in _data/glossary.yml. -->
 
-This glossary defines the business and legal terms you will meet while forming your LLC. Terms are in alphabetical order, and most entries link to the step where the term matters most.
+This glossary defines the business and legal terms you will meet while forming your LLC, in plain language. Terms are in alphabetical order, and most entries link to the step where the term matters most.
 
 <dl class="glossary">
 {%- for entry in site.data.glossary %}

@@ -9,12 +9,12 @@ website: "https://happyvalley.launchbox.psu.edu"
 link_text: "Happy Valley LaunchBox website"
 publisher: "Invent Penn State"
 cost: "Free programs; No equity taken; No fees charged"
-last_verified: "" # TODO: EJ enter the month and year you last checked this site, for example "December 2026". Until then the page shows "Not yet confirmed."
+last_verified: "December 2026"
 
 # Used in section tables and on the Cost at a Glance page.
 cost_summary: "Free programs; no equity, no fees"
 cost_tag: "Free programs" # Short cost shown in the home page diagram
-outcome: "Mentors, a cohort, deadlines, and possible startup funding" # DRAFT: EJ to reword
+outcome: "Mentors, a cohort, deadlines, and possible startup funding"
 
 # Previous and next links at the bottom of the page.
 prev_page:
@@ -25,7 +25,6 @@ next_page:
   url: /resources/github-student-developer-pack/
 
 # Callouts shown above the abstract. type is cost, deadline, or warning.
-# DRAFT: EJ to reword
 key_points:
   - type: deadline
     text: "FastTrack and Summer Founders accept applications only during set windows. Check the Apply Now page early each semester."

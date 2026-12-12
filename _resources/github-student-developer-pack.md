@@ -14,7 +14,7 @@ last_verified: "" # TODO: EJ enter the month and year you last checked this site
 # Used in section tables and on the Cost at a Glance page.
 cost_summary: "Free with verified student status (free domain covers the first year only)"
 cost_tag: "Free for students" # Short cost shown in the home page diagram
-outcome: "Free hosting credit, developer tools, and a first year domain" # DRAFT: EJ to reword
+outcome: "Free hosting credit, developer tools, and a first year domain"
 
 # Previous and next links at the bottom of the page.
 prev_page:
@@ -25,7 +25,6 @@ next_page:
   url: /turn-it-into-experience/
 
 # Callouts shown above the abstract. type is cost, deadline, or warning.
-# DRAFT: EJ to reword
 key_points:
   - type: cost
     text: "The free domain covers the first year only. Budget for the renewal so your client facing site stays online."

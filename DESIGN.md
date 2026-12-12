@@ -18,9 +18,6 @@ colors:
   copper-tint: "#f8ede3"
   copper-line: "#c99a6e"
   focus-on-green: "#ffd84d"
-  amber-ink: "#7a4a00"
-  amber-tint: "#fff4d6"
-  amber-line: "#c9a227"
 typography:
   display:
     fontFamily: "Archivo, Public Sans, system-ui, sans-serif"
@@ -179,12 +176,11 @@ A restrained datasheet palette: one structural green, one semantic copper, and a
 - **Copper Tint** (`copper-tint`) and **Copper Line** (`copper-line`): background and border of the cost callout.
 
 ### Tertiary
-- **Placeholder Amber** (`amber-tint`, `amber-line`, `amber-ink`): the dashed TODO placeholder block on the unwritten Turn It Into Experience page. It is a temporary authoring state, not part of the reading palette.
 - **Signal Yellow** (`focus-on-green`): the focus ring inside green bands and the hero, where the green ring would vanish.
 
 ### Neutral
 - **Paper** (`paper`): the reading ground, warning callout fill, and step navigation cards at rest.
-- **Panel** (`panel`): the default callout fill, the footer, and the contents toggle hover. A faintly green tinted grey.
+- **Panel** (`panel`): the default callout fill, the example block fill, the footer, and the contents toggle hover. A faintly green tinted grey.
 - **Ink** (`ink`): body text, headings, and every structural rule: the 3px table top rule, the 2px h2 opener rule, the step navigation and diagram block borders, and the warning callout border.
 - **Secondary Ink** (`ink-2`): spec row labels, column headers, URLs printed beside link text, captions, sub entries in the contents rail, the revision line.
 - **Hairline** (`rule`): row dividers, the header bottom border, the contents rail line, callout borders, and figure frames.
@@ -268,6 +264,9 @@ A 5rem green square tile (4rem under 30rem) with a tiny "Step" label in silkscre
 - **Cost:** copper tint fill, copper line border, copper label.
 - **Warning:** white fill with a 2px ink border and ink label. No amber.
 
+### Example Block
+A worked example on Turn It Into Experience (a sample resume entry or interview answer): panel fill, a hairline border on all four sides, 3px corners, 1rem by 1.5rem padding, matching the default callout. An uppercase green Archivo label names the example, and the line under it, which says the example is fictional, is set in secondary ink italic.
+
 ### Navigation
 - **Running head:** white, hairline bottom border; a green 2.25rem chip mark beside the Archivo 800 title.
 - **Primary nav:** Archivo 600 links, 2.75rem tall targets, a 3px bottom bar: hairline on hover, green on the current page with weight 750. Section links carry a numbered green pin. Below 40rem the nav becomes one sideways scrolling row that snaps to whole items, opens scrolled to the current page, and fades only the edge that has more items past it.
@@ -297,7 +296,7 @@ Panel fill under a 3px ink rule. Title, authorship, the independence statement, 
 ### Don't:
 - **Don't** add drop shadows to tiles, cards, callouts, or buttons; depth is drawn with rules.
 - **Don't** use copper for links, headings, or emphasis that is not money.
-- **Don't** use amber in the reading palette; it exists only for the TODO placeholder.
+- **Don't** add hues beyond green, copper, ink, and signal yellow; amber and other warning colors are not part of the palette.
 - **Don't** fill large areas of the reading column with green; green is for bands, tiles, pins, and state.
 - **Don't** place small uppercase taglines above headings; labels name fields and states only.
 - **Don't** use Penn State logos or an official university look; a reader must not mistake this for a university page.

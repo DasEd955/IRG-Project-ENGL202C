@@ -29,9 +29,9 @@ Read on laptops and phones, often section by section across several sittings, al
 ## Capabilities and Constraints
 
 - Six resources in two sections: Get Set Up Legally (Entrepreneur Assistance Clinic, PA Business Filing Services, IRS EIN) and Build the Business (Penn State SBDC, Happy Valley LaunchBox, GitHub Student Developer Pack).
-- Extra features: Turn It Into Experience (author writes it; TODO placeholders), Glossary, Cost at a Glance.
+- Extra features: Turn It Into Experience (resume entry and interview answer, with fictional worked examples), Glossary, Cost at a Glance.
 - Abstracts are the author's text, used verbatim, one Markdown file each.
-- Writing rules for generated text: no em or en dashes, avoid hyphenated compounds, plain language, acronyms spelled out on first use, dates written in full, no invented facts; drafts marked `<!-- DRAFT: EJ to reword -->`.
+- Writing rules for generated text: no em or en dashes, avoid hyphenated compounds, plain language, acronyms spelled out on first use, dates written in full, no invented facts.
 - Screenshots may be added later by the author; resource pages need a documented place for them.
 
 ## Brand Commitments

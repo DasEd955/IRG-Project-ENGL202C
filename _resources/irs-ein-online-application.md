@@ -9,12 +9,12 @@ website: "https://www.irs.gov/ein"
 link_text: "IRS Employer Identification Number page"
 publisher: "Internal Revenue Service, U.S. Department of the Treasury"
 cost: "Free to apply; No processing fee; Issued immediately online"
-last_verified: "" # TODO: EJ enter the month and year you last checked this site, for example "December 2026". Until then the page shows "Not yet confirmed."
+last_verified: "December 2026"
 
 # Used in section tables and on the Cost at a Glance page.
 cost_summary: "Free"
 cost_tag: "Free" # Short cost shown in the home page diagram
-outcome: "A federal tax ID for your LLC, issued the same day" # DRAFT: EJ to reword
+outcome: "A federal tax ID for your LLC, issued the same day"
 
 # Previous and next links at the bottom of the page.
 prev_page:
@@ -25,7 +25,6 @@ next_page:
   url: /build-the-business/
 
 # Callouts shown above the abstract. type is cost, deadline, or warning.
-# DRAFT: EJ to reword
 key_points:
   - type: warning
     text: "Apply only on IRS.gov. Third party websites charge a fee to submit the same free application."

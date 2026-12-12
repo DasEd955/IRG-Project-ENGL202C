@@ -95,11 +95,6 @@
   --copper-tint: #f8ede3;
   --copper-line: #c99a6e;
 
-  /* Warning amber */
-  --amber-ink: #7a4a00;      /* 6.8:1 on amber tint */
-  --amber-tint: #fff4d6;
-  --amber-line: #c9a227;
-
   --focus: var(--green);
 
   /* Type */
@@ -1706,24 +1701,30 @@ strong {
   color: var(--ink-2);
 }
 
-.todo {
+.example {
   padding: var(--space-4) var(--space-5);
-  border: 2px dashed var(--amber-line);
+  border: 1px solid var(--rule);
   border-radius: var(--radius);
-  background: var(--amber-tint);
+  background: var(--panel);
 }
 
-.todo__label {
+.example > * + * {
+  margin-top: var(--space-3);
+}
+
+.example__label {
   font-family: var(--font-display);
   font-size: var(--step--1);
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--amber-ink);
+  color: var(--green);
 }
 
-.todo__label + p {
+.example__label + p {
   margin-top: var(--space-1);
+  color: var(--ink-2);
+  font-style: italic;
 }
 
 /* 14. Footer */

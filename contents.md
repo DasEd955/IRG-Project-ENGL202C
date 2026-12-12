@@ -11,9 +11,7 @@ next_page:
   title: "About This Guide"
   url: /about/
 ---
-<!-- DRAFT: EJ to reword -->
-
-The guide has four parts: front matter that explains the guide, two sections of resources in roadmap order, and reference pages you can use at any time.
+The guide has four parts: front matter that explains the guide and who wrote it, two sections of resources in roadmap order, and reference pages you can use at any time.
 
 {% assign steps = site.resources | sort: "step" %}
 <ol class="contents">

@@ -9,12 +9,12 @@ website: "https://sbdc.psu.edu"
 link_text: "Penn State Small Business Development Center website"
 publisher: "Penn State Small Business Development Center, part of the Pennsylvania SBDC network"
 cost: "Free consulting; Minimal fees for some seminars and workshops"
-last_verified: "" # TODO: EJ enter the month and year you last checked this site, for example "December 2026". Until then the page shows "Not yet confirmed."
+last_verified: "December 2026"
 
 # Used in section tables and on the Cost at a Glance page.
 cost_summary: "Free consulting; small fees for some workshops"
 cost_tag: "Free consulting" # Short cost shown in the home page diagram
-outcome: "A business plan and the financial projections lenders expect" # DRAFT: EJ to reword
+outcome: "A business plan and the financial projections lenders expect"
 
 # Previous and next links at the bottom of the page.
 prev_page:
@@ -25,7 +25,6 @@ next_page:
   url: /resources/happy-valley-launchbox/
 
 # Callouts shown above the abstract. type is cost, deadline, or warning.
-# DRAFT: EJ to reword
 key_points:
   - type: warning
     text: "The SBDC does not provide funding. Its consultants help you prepare the projections a lender will ask for."
