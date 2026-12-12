@@ -9,7 +9,7 @@ website: "https://file.dos.pa.gov"
 link_text: "Pennsylvania Business Filing Services portal"
 publisher: "Pennsylvania Department of State, Bureau of Corporations and Charitable Organizations"
 cost: "$125 to form an LLC; $7 annual filing report; Free to search"
-last_verified: "" # TODO: EJ enter the month and year you last checked this site, for example "December 2026". Until then the page shows "Not yet confirmed."
+last_verified: "December 2026"
 
 # Used in section tables and on the Cost at a Glance page.
 cost_summary: "$125 to form the LLC; $7 annual report due September 30 starting the year after formation"

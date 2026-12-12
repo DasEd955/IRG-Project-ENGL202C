@@ -9,7 +9,7 @@ website: "https://education.github.com/pack"
 link_text: "GitHub Student Developer Pack page"
 publisher: "GitHub, Inc. (GitHub Education)"
 cost: "Free with verified student status; Verification renewed every two years"
-last_verified: "" # TODO: EJ enter the month and year you last checked this site, for example "December 2026". Until then the page shows "Not yet confirmed."
+last_verified: "December 2026"
 
 # Used in section tables and on the Cost at a Glance page.
 cost_summary: "Free with verified student status (free domain covers the first year only)"
